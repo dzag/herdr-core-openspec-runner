@@ -1,0 +1,36 @@
+{
+  "$comment": "Copy this file to profiles.json, then set your provider and models. Each profile binds a model and a thinking level to every role.",
+  "default": "general",
+  "profiles": {
+    "general": {
+      "provider": "your-provider",
+      "roles": {
+        "implementer": { "model": "your-model", "thinking": "low" },
+        "committer": { "model": "your-model", "thinking": "low" },
+        "standardsReviewer": { "model": "your-model", "thinking": "medium" },
+        "specReviewer": { "model": "your-model", "thinking": "medium" },
+        "reviewSummarizer": { "model": "your-model", "thinking": "medium" }
+      }
+    },
+    "frontend": {
+      "provider": "your-provider",
+      "roles": {
+        "implementer": { "model": "your-model", "thinking": "medium" },
+        "committer": { "model": "your-model", "thinking": "low" },
+        "standardsReviewer": { "model": "your-model", "thinking": "medium" },
+        "specReviewer": { "model": "your-model", "thinking": "medium" },
+        "reviewSummarizer": { "model": "your-model", "thinking": "medium" }
+      }
+    },
+    "small-task": {
+      "provider": "your-provider",
+      "roles": {
+        "implementer": { "model": "your-model", "thinking": "medium" },
+        "committer": { "model": "your-model", "thinking": "low" },
+        "standardsReviewer": { "model": "your-model", "thinking": "medium" },
+        "specReviewer": { "model": "your-model", "thinking": "medium" },
+        "reviewSummarizer": { "model": "your-model", "thinking": "medium" }
+      }
+    }
+  }
+}
